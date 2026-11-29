@@ -36,7 +36,9 @@ Engine-Team
 
 ## ライセンス
 
-未決定。
+[GameEngine Proprietary Use License 1.0](LICENSE) を適用します。クレジット表記付きで、未改変の GameEngine を使った完成済みゲームと必要な実行コンポーネントを一体として配布できます。エンジン SDK 本体の改変・単体再配布には FUREQ-DEVELOP の事前の明示的な書面許可が必要です。描画ライブラリなどの依存物には、それぞれのライセンスが適用されます。
+
+必須クレジット: `GameEngine (c) 2026 FUREQ-DEVELOP. Used under license.`
 
 ## 利用方法
 
