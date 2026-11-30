@@ -17,7 +17,7 @@ RenderingLibraryを利用するモジュール型ゲームエンジンSDKです�
 | --- | --- |
 | External/RenderingLibrary | RenderingLibrary |
 
-`External/RenderingLibrary` は [ATMERA SDK v0.1.1 Preview](https://github.com/FUREQ-DEVELOP/RenderingLibrary/releases/tag/v0.1.1) の配布先を参照します。ATMERA を利用したゲームでは、GameEngine のクレジットに加えて ATMERA の [ライセンス](External/RenderingLibrary/LICENSE) に定めるクレジットも必要です。
+`External/RenderingLibrary` は [ATMERA SDK v0.1.2 Preview](https://github.com/FUREQ-DEVELOP/RenderingLibrary/releases/tag/v0.1.2) の配布先を参照します。ATMERA を利用したゲームでは、GameEngine のクレジットに加えて ATMERA の [ライセンス](External/RenderingLibrary/LICENSE) に定めるクレジットも必要です。
 
 ## 関連製品
 
