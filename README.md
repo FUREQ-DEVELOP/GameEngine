@@ -1,6 +1,6 @@
 # GameEngine
 
-RenderingLibraryを利用するモジュール型ゲームエンジンSDKです。
+ATMERA を描画基盤として利用するモジュール型ゲームエンジン SDK「Aeris Engine」です。
 
 ## 開発目標
 
@@ -34,7 +34,7 @@ Engine-Team
 
 ## 開発状況
 
-開発準備中。ソースコードの実装は未開始です。
+最初の実装として `src/Aeris.Engine` に描画 API に依存しないシーン、キューブの配置、シーン JSON 保存・読み込みを追加しました。描画 API と描画プラグインは ATMERA 側が所有し、Aeris のパッケージは ATMERA に依存できます。逆方向の依存は禁止します。`dotnet run --project Tests/Aeris.Engine.Tests/Aeris.Engine.Tests.csproj -c Release` でシーンの検証を実行できます。
 
 ## ライセンス
 
