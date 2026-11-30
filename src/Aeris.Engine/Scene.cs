@@ -30,7 +30,8 @@ public sealed class Scene
         var scene = JsonSerializer.Deserialize<Scene>(File.ReadAllText(path))
             ?? throw new InvalidDataException("Scene is empty.");
         if (scene.Objects is null || scene.Objects.Any(x => x is null || x.Id == Guid.Empty ||
-            !double.IsFinite(x.X) || !double.IsFinite(x.Y) || !double.IsFinite(x.Z)))
+            !Enum.IsDefined(x.Primitive) || !double.IsFinite(x.X) ||
+            !double.IsFinite(x.Y) || !double.IsFinite(x.Z)))
             throw new InvalidDataException("Scene contains an invalid object.");
         if (scene.Objects.Select(x => x.Id).Distinct().Count() != scene.Objects.Count)
             throw new InvalidDataException("Scene contains duplicate object IDs.");
